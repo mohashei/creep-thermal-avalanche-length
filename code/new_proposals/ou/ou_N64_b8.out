@@ -1,0 +1,4 @@
+N 64 c 2 T 0.0075 x 0.1994 dt 0.0002  B/T 8.00  time 22015 crossings 12647 (incl. recrossings)  neighbour pairs within 0.2: 304
+   tail of gaps > 0.5: 1610 gaps, rate of separated crossings per site = 0.00119 +- 0.00003 ;  formula (level corrected for the time step) 0.00150, ratio 0.795 ;  uncorrected formula 0.00162
+   tail of gaps > 1.0: 1500 gaps, rate of separated crossings per site = 0.00115 +- 0.00003 ;  formula (level corrected for the time step) 0.00150, ratio 0.769 ;  uncorrected formula 0.00162
+   tail of gaps > 2.0: 1367 gaps, rate of separated crossings per site = 0.00113 +- 0.00003 ;  formula (level corrected for the time step) 0.00150, ratio 0.754 ;  uncorrected formula 0.00162

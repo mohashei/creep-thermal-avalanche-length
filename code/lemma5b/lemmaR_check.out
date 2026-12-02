@@ -1,0 +1,10 @@
+  N=4 c=0.15 m2=0.05 lam=0.5 U/U1=3.0 : 2400 comparisons (1503 with a moving system 1), violations 0, largest S1/S2 1.000
+  N=4 c=0.50 m2=0.05 lam=0.5 U/U1=3.0 : 2400 comparisons (1440 with a moving system 1), violations 0, largest S1/S2 1.000
+  N=5 c=2.00 m2=0.05 lam=0.5 U/U1=3.5 : 2400 comparisons (1372 with a moving system 1), violations 0, largest S1/S2 1.000
+  N=5 c=0.50 m2=0.20 lam=1.0 U/U1=2.0 : 2400 comparisons (1367 with a moving system 1), violations 0, largest S1/S2 1.000
+push scaled by 1.0: 9600 comparisons, 5682 with system 1 moving, 0 violations, largest S1/S2 1.000
+  N=4 c=0.15 m2=0.05 lam=0.5 U/U1=3.0 : 2400 comparisons (1481 with a moving system 1), violations 12, largest S1/S2 4.663
+  N=4 c=0.50 m2=0.05 lam=0.5 U/U1=3.0 : 2400 comparisons (1440 with a moving system 1), violations 15, largest S1/S2 1.211
+  N=5 c=2.00 m2=0.05 lam=0.5 U/U1=3.5 : 2400 comparisons (1365 with a moving system 1), violations 26, largest S1/S2 1.896
+  N=5 c=0.50 m2=0.20 lam=1.0 U/U1=2.0 : 2400 comparisons (1368 with a moving system 1), violations 51, largest S1/S2 3.206
+push scaled by 0.5: 9600 comparisons, 5654 with system 1 moving, 104 violations, largest S1/S2 4.663

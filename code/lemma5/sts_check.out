@@ -1,0 +1,6 @@
+N=6 c=0.5 m2=0.1 lam=0.5 U=2.00 U1, 4000 samples (taken every 2.5 in w; not independent)
+  uniform advance of the well: mean displacement per site / advance = 1.0006 +- 0.0201 (exact value 1)
+  local push delta =  0.5: mean total displacement 0.5465 +- 0.0681  (identity: 0.5); largest 113.3
+  local push delta =  2.0: mean total displacement 1.9759 +- 0.1167  (identity: 2.0); largest 113.4
+  local push delta =  8.0: mean total displacement 7.9476 +- 0.2267  (identity: 8.0); largest 113.9
+  kick kappa*1.2*G e_k: mean total displacement 11.7394 +- 0.2662  (bound kappa*Delta/m2 = 12.00; the kick itself is 1.091)

@@ -1,0 +1,4 @@
+N=16 W=4 c=0.2 m2=0.005 dl=0.2 Gam=1 events=12000 maxlake=15500 overflow=0
+N=16 W=4 c=0.2 m2=0.005 dl=0.2 Gam=0.8 events=12000 maxlake=5083 overflow=0
+N=16 W=4 c=0.2 m2=0.005 dl=0.2 Gam=0.9 events=12000 maxlake=11144 overflow=0
+N=16 W=4 c=0.2 m2=0.005 dl=0.2 Gam=1.1 events=12000 maxlake=27748 overflow=0

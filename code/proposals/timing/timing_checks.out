@@ -1,0 +1,34 @@
+== A. trigger-uncertainty inequality, any network (widths in units of the trigger's) ==
+single event                                   SD(X_n)= 1.280  SD(D)= 0.000  sum= 1.280 (>= 1.283)   P(|dX_n|>=1/2)+2P(D>=1/2)= 0.754 (>= 0.538)   E[D]= 0.000 >= ln(1/SD)=-0.247 
+1 equal precursors in series, then the bulk    SD(X_n)= 0.801  SD(D)= 1.001  sum= 1.803 (>= 1.283)   P(|dX_n|>=1/2)+2P(D>=1/2)= 1.852 (>= 0.538)   E[D]= 1.003 >= ln(1/SD)= 0.221 | sqrt(psi'(2))=0.803
+4 equal precursors in series, then the bulk    SD(X_n)= 0.471  SD(D)= 1.193  sum= 1.664 (>= 1.283)   P(|dX_n|>=1/2)+2P(D>=1/2)= 2.395 (>= 0.538)   E[D]= 2.079 >= ln(1/SD)= 0.754 | sqrt(psi'(5))=0.470
+19 equal precursors in series, then the bulk   SD(X_n)= 0.227  SD(D)= 1.261  sum= 1.487 (>= 1.283)   P(|dX_n|>=1/2)+2P(D>=1/2)= 2.118 (>= 0.538)   E[D]= 3.547 >= ln(1/SD)= 1.485 | sqrt(psi'(20))=0.226
+99 equal precursors in series, then the bulk   SD(X_n)= 0.100  SD(D)= 1.276  sum= 1.376 (>= 1.283)   P(|dX_n|>=1/2)+2P(D>=1/2)= 2.000 (>= 0.538)   E[D]= 5.177 >= ln(1/SD)= 2.301 | sqrt(psi'(100))=0.100
+weak bottlenecks, rho=0.1 (10 x 0.01)          SD(X_n)= 0.921  SD(D)= 0.467  sum= 1.388 (>= 1.283)   P(|dX_n|>=1/2)+2P(D>=1/2)= 0.992 (>= 0.538)   E[D]= 0.284 >= ln(1/SD)= 0.082 
+weak bottlenecks, rho=0.25 (5 x 0.05)          SD(X_n)= 0.769  SD(D)= 0.646  sum= 1.415 (>= 1.283)   P(|dX_n|>=1/2)+2P(D>=1/2)= 1.274 (>= 0.538)   E[D]= 0.515 >= ln(1/SD)= 0.263 
+layered network, 6 layers x 8, 'all needed'    SD(X_n)= 0.303  SD(D)= 1.199  sum= 1.503 (>= 1.283)   P(|dX_n|>=1/2)+2P(D>=1/2)= 2.242 (>= 0.538)   E[D]= 2.443 >= ln(1/SD)= 1.193 
+layered network, 6 layers x 8, 'any suffices'  SD(X_n)= 0.516  SD(D)= 1.042  sum= 1.559 (>= 1.283)   P(|dX_n|>=1/2)+2P(D>=1/2)= 2.183 (>= 0.538)   E[D]= 1.395 >= ln(1/SD)= 0.661 
+layered network, 12 layers x 8, weights<0.2    SD(X_n)= 0.309  SD(D)= 1.073  sum= 1.383 (>= 1.283)   P(|dX_n|>=1/2)+2P(D>=1/2)= 2.172 (>= 0.538)   E[D]= 1.714 >= ln(1/SD)= 1.173 
+unequal widths: second step width 0.2, c=1     SD(X_n)= 0.452  SD(D)= 1.032  sum= 1.484 (>= 1.283)   P(|dX_n|>=1/2)+2P(D>=1/2)= 1.237 (>= 0.538)   E[D]= 0.759 >= ln(1/SD)= 0.794 
+unequal widths: second step width 5, c=1       SD(X_n)= 2.356  SD(D)= 2.322  sum= 4.678 (>= 1.283)   P(|dX_n|>=1/2)+2P(D>=1/2)= 2.695 (>= 0.538)   E[D]= 3.255 >= ln(1/SD)=-0.857 
+
+== B. the dichotomy of the proposals note: constants ==
+rho=0.0500: Theorem-3 bound 1-rho ln(1+1/rho) = 0.8478;  exact mean trigger share for R=rho fixed = 0.8703
+rho=0.1000: Theorem-3 bound 1-rho ln(1+1/rho) = 0.7602;  exact mean trigger share for R=rho fixed = 0.7985
+rho=0.2000: Theorem-3 bound 1-rho ln(1+1/rho) = 0.6416;  exact mean trigger share for R=rho fixed = 0.7013
+rho=0.2499: Theorem-3 bound 1-rho ln(1+1/rho) = 0.5977;  exact mean trigger share for R=rho fixed = 0.6648
+rho=0.25, 1 equal bottlenecks: P(X_n-X_1 >= s ln(1+rho/2) = 0.118 s) = 0.666   (proposal's floor 0.032)
+rho=0.25, 25 equal bottlenecks: P(X_n-X_1 >= s ln(1+rho/2) = 0.118 s) = 0.855   (proposal's floor 0.032)
+rho=1.0, 4 equal bottlenecks: P(X_n-X_1 >= s ln(1+rho/2) = 0.405 s) = 0.803   (proposal's floor 0.032)
+rho=4.0, 4 equal bottlenecks: P(X_n-X_1 >= s ln(1+rho/2) = 1.099 s) = 0.803   (proposal's floor 0.032)
+rho=4.0, 400 equal bottlenecks: P(X_n-X_1 >= s ln(1+rho/2) = 1.099 s) = 0.864   (proposal's floor 0.032)
+
+== C. counting bound: all near-threshold stops in series (worst case) ==
+N = p0 f_T n_cov; overshoots y_k Poisson with density N/f_T, weights c_k=exp(-y_k/f_T), every one in series before step n
+    N    Var(X_n)/s^2 (MC)   1/(2N)    bound [1-r ln(1+1/r)]^2/(1+N_eps), eps=1/(4N)   ratio MC/bound
+   0.25      1.02167         2.00000      0.56463                                     1.81   (violations: 0 of 40)
+   1.00      0.51842         0.50000      0.27393                                     1.89   (violations: 0 of 40)
+   4.00      0.11589         0.12500      0.02928                                     3.96   (violations: 0 of 40)
+  16.00      0.03104         0.03125      0.00542                                     5.73   (violations: 0 of 40)
+  64.00      0.00763         0.00781      0.00098                                     7.81   (violations: 0 of 40)
+ 256.00      0.00195         0.00195      0.00020                                     9.69   (violations: 0 of 40)

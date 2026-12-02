@@ -1,0 +1,10 @@
+N=3 c=0.2 m2=0.05 U/U1=3.9 kG0=0.722 kG1=0.115 : configurations at rest with a non-trivial basin 87 ; rest lost by lengthening one hopped first width in 0
+N=3 c=0.5 m2=0.05 U/U1=3.9 kG0=0.579 kG1=0.187 : configurations at rest with a non-trivial basin 30 ; rest lost by lengthening one hopped first width in 1
+     first: site 2, +0.102, d=[-0.0315 -0.0223  0.1565], widths=[array([1.1332, 2.5801, 1.8931]), array([1.3937, 4.0521, 1.7544]), array([1.1357, 2.8803, 2.1789])]
+N=3 c=2.0 m2=0.05 U/U1=3.9 kG0=0.412 kG1=0.270 : configurations at rest with a non-trivial basin 3 ; rest lost by lengthening one hopped first width in 0
+N=4 c=0.5 m2=0.05 U/U1=3.9 kG0=0.564 kG1=0.156 : configurations at rest with a non-trivial basin 8 ; rest lost by lengthening one hopped first width in 0
+N=4 c=2.0 m2=0.05 U/U1=3.9 kG0=0.365 kG1=0.210 : configurations at rest with a non-trivial basin 0 ; rest lost by lengthening one hopped first width in 0
+N=4 c=5.0 m2=0.05 U/U1=3.9 kG0=0.295 kG1=0.226 : configurations at rest with a non-trivial basin 0 ; rest lost by lengthening one hopped first width in 0
+N=5 c=5.0 m2=0.02 U/U1=3.9 kG0=0.267 kG1=0.195 : configurations at rest with a non-trivial basin 0 ; rest lost by lengthening one hopped first width in 0
+N=4 c=2.0 m2=0.05 U/U1=2.0 kG0=0.365 kG1=0.210 : configurations at rest with a non-trivial basin 0 ; rest lost by lengthening one hopped first width in 0
+N=4 c=5.0 m2=0.05 U/U1=1.5 kG0=0.295 kG1=0.226 : configurations at rest with a non-trivial basin 0 ; rest lost by lengthening one hopped first width in 0

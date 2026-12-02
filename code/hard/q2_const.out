@@ -1,0 +1,8 @@
+Gam=0.5 sE=1 cE=0.05 G=0 : alpha=0.450 beta=0.0500
+best choice: slab of 1 cells, cone slope A=3 slabs per site, radius r=0, log10 C = 0.9, p_1 = 0.1974; the bound is below 1 for heights above 2 cells
+Gam=1 sE=0.316 cE=0.008 G=0 : alpha=3.139 beta=0.0253
+best choice: slab of 3 cells, cone slope A=37 slabs per site, radius r=12, log10 C = 92.0, p_1 = 0.6390; the bound is below 1 for heights above 1423 cells
+Gam=1 sE=0.316 cE=0.064 G=0 : alpha=2.962 beta=0.2025
+best choice: slab of 4 cells, cone slope A=29 slabs per site, radius r=378, log10 C = 2672.9, p_1 = 0.5711; the bound is below 1 for heights above 43956 cells
+Gam=1 sE=1 cE=0.3 G=0 : alpha=0.700 beta=0.3000
+best choice: slab of 1 cells, cone slope A=6 slabs per site, radius r=3, log10 C = 9.1, p_1 = 0.3829; the bound is below 1 for heights above 23 cells

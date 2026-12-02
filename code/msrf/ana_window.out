@@ -1,0 +1,14 @@
+
+m2=0.0125 (L_m=11.3), ring 32
+   window 4: events 3575, activated 1101, mean S_dd 2.408, mean span 3.36, share of saddles as wide as the window 0.501
+   window 5: events 4612, activated 1893, mean S_dd 2.802, mean span 3.81, share of saddles as wide as the window 0.340
+   window 6: events 1370, activated 624, mean S_dd 3.053, mean span 4.15, share of saddles as wide as the window 0.207
+   window 4 -> 5: range 905-6831 (956 activated events): force difference -0.02769 (halves -0.02490, -0.03049);  friction sum 0.271;  equivalent rise of Gamma 0.1023
+   window 5 -> 6: range 905-2661 (383 activated events): force difference -0.00844 (halves -0.00822, -0.00867);  friction sum 0.339;  equivalent rise of Gamma 0.0249
+
+m2=0.003125 (L_m=22.6), ring 64
+   window 4: events 3031, activated 998, mean S_dd 2.359, mean span 3.28, share of saddles as wide as the window 0.461
+   window 5: events 2584, activated 1141, mean S_dd 2.746, mean span 3.75, share of saddles as wide as the window 0.302
+   window 6: events 907, activated 456, mean S_dd 3.014, mean span 4.02, share of saddles as wide as the window 0.191
+   window 4 -> 5: range 1113-9560 (743 activated events): force difference -0.02514 (halves -0.02625, -0.02402);  friction sum 0.316;  equivalent rise of Gamma 0.0795
+   window 5 -> 6: range 979-3404 (273 activated events): force difference -0.01039 (halves -0.00875, -0.01203);  friction sum 0.321;  equivalent rise of Gamma 0.0324

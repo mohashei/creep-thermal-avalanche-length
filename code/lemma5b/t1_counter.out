@@ -1,0 +1,38 @@
+--- explicit example, ring of 2
+m2=1e-09  kG0=0.7500 kG1=0.2500  U/U1=4  xU=0.7500  Ds=2.000  margins x_i=0.5530 x_j=0.4500
+   basin nodes (hops, pass, energy): [((0, 0), 0.0, np.float64(0.0)), ((0, 1), np.float64(0.135), np.float64(0.075)), ((1, 1), np.float64(0.1362), np.float64(0.003)), ((1, 0), np.float64(0.2039), np.float64(0.178))]
+   at rest with width_j = 1.0 : True
+   width_j = 1.0200  at rest: True   E(1,1) = 0.00205
+   width_j = 1.0500  at rest: True   E(1,1) = 0.00081
+   width_j = 1.0735  at rest: True   E(1,1) = 0.00000
+   width_j = 1.0800  at rest: False  E(1,1) = -0.00020
+   width_j = 1.1000  at rest: False  E(1,1) = -0.00075
+   width_j = 1.2000  at rest: False  E(1,1) = -0.00200
+   width_j = 1.3000  at rest: False  E(1,1) = -0.00075
+   width_j = 1.3265  at rest: True   E(1,1) = 0.00000
+   width_j = 1.3400  at rest: True   E(1,1) = 0.00045
+   width_j = 1.5000  at rest: True   E(1,1) = 0.00925
+   width_j = 2.0000  at rest: True   E(1,1) = not reached
+   width_j = 4.0000  at rest: True   E(1,1) = not reached
+m2=0.01  kG0=0.7438 kG1=0.2463  U/U1=4  xU=0.7438  Ds=2.000  margins x_i=0.5468 x_j=0.4463
+   basin nodes (hops, pass, energy): [((0, 0), 0.0, np.float64(0.0)), ((0, 1), np.float64(0.1339), np.float64(0.07438)), ((1, 1), np.float64(0.1351), np.float64(0.003)), ((1, 0), np.float64(0.201), np.float64(0.17491))]
+   at rest with width_j = 1.0 : True
+   width_j = 1.0200  at rest: True   E(1,1) = 0.00217
+   width_j = 1.0500  at rest: True   E(1,1) = 0.00113
+   width_j = 1.0735  at rest: True   E(1,1) = 0.00047
+   width_j = 1.0800  at rest: True   E(1,1) = 0.00031
+   width_j = 1.1000  at rest: False  E(1,1) = -0.00010
+   width_j = 1.2000  at rest: False  E(1,1) = -0.00064
+   width_j = 1.3000  at rest: True   E(1,1) = 0.00138
+   width_j = 1.3265  at rest: True   E(1,1) = 0.00235
+   width_j = 1.3400  at rest: True   E(1,1) = 0.00291
+   width_j = 1.5000  at rest: True   E(1,1) = 0.01312
+   width_j = 2.0000  at rest: True   E(1,1) = not reached
+   width_j = 4.0000  at rest: True   E(1,1) = not reached
+--- random hunt: lengthen the first width of a site (by 0.02 ... 0.8), state at rest before
+N=3 c=0.50 m2=0.05 lam=0.5 U/U1=3.5  kG0=0.579 : sites that hop in the basin, lengthened: 1356 trials, rest lost in 0
+N=4 c=0.15 m2=0.03 lam=0.5 U/U1=3.0  kG0=0.772 : sites that hop in the basin, lengthened: 1344 trials, rest lost in 0
+N=4 c=0.50 m2=0.03 lam=0.5 U/U1=3.0  kG0=0.572 : sites that hop in the basin, lengthened: 1398 trials, rest lost in 0
+N=4 c=2.00 m2=0.03 lam=0.5 U/U1=3.0  kG0=0.370 : sites that hop in the basin, lengthened: 858 trials, rest lost in 0
+N=5 c=2.00 m2=0.03 lam=0.5 U/U1=3.9  kG0=0.348 : sites that hop in the basin, lengthened: 1920 trials, rest lost in 0
+N=5 c=5.00 m2=0.03 lam=0.3 U/U1=3.9  kG0=0.265 : sites that hop in the basin, lengthened: 756 trials, rest lost in 0

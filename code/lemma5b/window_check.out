@@ -1,0 +1,8 @@
+N=6 c=0.15 m2=0.03 lam=0.5 U/U1=3.0 kG0=0.772 : triggers 2500, kind (a) long top with helpers 82 (single helper hop 80), helper sites 84, c_j<0: 0, c_j>iota_j: 0, largest c_j/iota_j 0.888
+    helper sites by distance to the top site (count, mean c_j, mean iota_j): {1: (73, 0.0314, 0.0838), 2: (9, 0.0049, 0.0089), 3: (2, 0.0013, 0.002)}
+N=6 c=0.50 m2=0.03 lam=0.5 U/U1=3.0 kG0=0.566 : triggers 2500, kind (a) long top with helpers 190 (single helper hop 181), helper sites 199, c_j<0: 0, c_j>iota_j: 0, largest c_j/iota_j 0.938
+    helper sites by distance to the top site (count, mean c_j, mean iota_j): {1: (140, 0.0491, 0.1606), 2: (51, 0.0227, 0.0574), 3: (8, 0.0119, 0.0762)}
+N=6 c=2.00 m2=0.03 lam=0.5 U/U1=3.0 kG0=0.338 : triggers 2500, kind (a) long top with helpers 145 (single helper hop 142), helper sites 148, c_j<0: 0, c_j>iota_j: 0, largest c_j/iota_j 0.659
+    helper sites by distance to the top site (count, mean c_j, mean iota_j): {1: (68, 0.0475, 0.213), 2: (56, 0.043, 0.1214), 3: (24, 0.0272, 0.0989)}
+N=7 c=2.00 m2=0.03 lam=0.3 U/U1=3.9 kG0=0.333 : triggers 2500, kind (a) long top with helpers 100 (single helper hop 98), helper sites 102, c_j<0: 0, c_j>iota_j: 0, largest c_j/iota_j 0.807
+    helper sites by distance to the top site (count, mean c_j, mean iota_j): {1: (46, 0.0538, 0.226), 2: (27, 0.0411, 0.1182), 3: (29, 0.0315, 0.0818)}

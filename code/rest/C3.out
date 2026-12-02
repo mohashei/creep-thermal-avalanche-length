@@ -1,0 +1,10 @@
+law=uni N=128 kappa=1 c=2 m2=0.005 p=(0.5,1.5) samples=2000  G0=0.3324  hops per trigger=70.8
+probability integral transform u of the spacing ahead: mean 0.4999 (predicted 0.5), variance 0.08313 (predicted 0.08333)
+  share with u < 0.10: 0.0995
+  share with u < 0.25: 0.2492
+  share with u < 0.50: 0.5000
+  share with u < 0.75: 0.7505
+correlation of u with d: -0.0011 ; of raw margin x with d: -0.7776
+correlation of u between neighbours: -0.0002 ; of raw margin x between neighbours: -0.0772
+triggers per site per unit of well advance: measured 0.01411 ; predicted r*mean(2*hazard) = 0.01402
+mean of u by sample time: 0.4999 +- 0.0006

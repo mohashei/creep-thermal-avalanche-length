@@ -1,0 +1,4 @@
+lam=   1: E|dX|/(2 ln2 s) = 0.9997   SD(X)/s = 1.2826 (pure: 1.2825)   share fired on wide branch = 0.0660
+lam=  10: E|dX|/(2 ln2 s) = 1.0064   SD(X)/s = 1.2912 (pure: 1.2825)   share fired on wide branch = 0.0660
+lam=  50: E|dX|/(2 ln2 s) = 1.0073   SD(X)/s = 1.2925 (pure: 1.2825)   share fired on wide branch = 0.0660
+lam= 150: E|dX|/(2 ln2 s) = 1.0075   SD(X)/s = 1.2927 (pure: 1.2825)   share fired on wide branch = 0.0660

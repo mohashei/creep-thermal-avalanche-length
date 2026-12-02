@@ -1,0 +1,7 @@
+N=3 c=0.2 m2=0.1 dl=0.2 Gam=1 BR=0 RF=1.58 keep=0 Lmax=1200 T=100 dw=0.1 landscapes=600 (bad 0) mean advance per site=8.14
+jumps over a pass=317828, with saddle on >=2 sites=76587; searches=4040490, mean nodes closed=52, overflow flag=0 (in rest tests 0, in the 3-Gamma pass search 0)
+redrawn ahead, still at rest: 15468 ; same final state: 15468 ; same whole trajectory: 15468
+landscapes in which an earlier state had examined cells that were redrawn: 508 of 600 (mean depth 6.5 cells); still-at-rest redraws in those: 11521, same trajectory: 11521
+redrawn ahead, not at rest: 1784532 ; of those rerun, same final state: 0
+control (one cell behind redrawn): 600 ; final state changed: 292
+brute-force definition checked on 295 updates, agreed on 295

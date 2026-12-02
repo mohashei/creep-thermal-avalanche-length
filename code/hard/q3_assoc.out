@@ -1,0 +1,11 @@
+=== Example 1: one site, two cells (frozen neighbours).  dE(1)=X0+c, dE(2)=X0+X1+4c ===
+cells lo/hi: [0, -20] [10, 20]  Gamma = 5  elastic 2 d^2
+landscapes at rest (bit0 = first cell high, bit1 = second cell high): [(0, 1), (1, 0), (1, 1)]
+covariances of single-cell events: {(0, 1): '-1/9'}
+=== Example 2: two sites, one cell each, one bond, frozen outer neighbours ===
+lo/hi: [-3] [20] c/2 = 2 Gamma = 5 rest: [(0, 1), (1, 0), (1, 1)] cov: {(0, 1): '-1/9'}
+=== Scan: ring of 3 sites, 2 cells per site (64 landscapes); and 2 sites x 2 cells with all increasing events ===
+ring of 3, 2 cells: parameter sets with a non-trivial rest set: 152 ; with a negatively correlated pair of single-cell events: 88 ; with such a pair on two different sites: 75
+most negative covariance: -1/9 = -0.1111111111111111 at (lo,hi,c/2,Gamma,|R|,cells) ([1, -2], [12, 7], 0, 7, 27, (0, 1))
+2 sites x 2 cells, all 168 increasing events: parameter sets 49 ; some pair of increasing events negatively correlated: 17 ; already for single cells: 17
+Example 1: rest set closed under cell-wise minimum? False

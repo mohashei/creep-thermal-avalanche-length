@@ -1,0 +1,5 @@
+ring of 4, c=2, m2=0.05, U=3.9U1: kG0=0.3647 kG1=0.2105 kG2=0.1667 xU=0.3601 Ds=1.9748 U=0.17781
+configurations at rest whose basin contains the node (1,1,0,0): 18083 ; rest lost after lengthening the width of site 1: 105
+example: widths (1.86125, 1.03232, 9, 9), margins x_0=0.55670 x_1=0.18949, positions d=[0.37392 0.32667 0.      0.     ], lengthening 0.03
+   before: [((0, 0, 0, 0), 0.0, 0.0), ((0, 1, 0, 0), 0.04922, 0.00127), ((1, 1, 0, 0), 0.15921, 0.00127)] at rest True
+   after : [((0, 0, 0, 0), 0.0, 0.0), ((0, 1, 0, 0), 0.05732, 0.01143), ((1, 1, 0, 0), 0.16355, -0.00032)] at rest False

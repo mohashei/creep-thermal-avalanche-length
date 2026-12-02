@@ -1,0 +1,30 @@
+speeds at T=0.008 (log10 v): [np.float64(-5.292), np.float64(-4.697), np.float64(-4.292), np.float64(-4.096), np.float64(-3.697), np.float64(-3.477), np.float64(-3.096), np.float64(-2.477)]
+
+T=0.008: friction F = [f(10v)-f(v)]/ln 10 at matched well speed, x1000 (block s.e.); in brackets the mean force of the pair
+   pair of speeds           L_m=5                 L_m=10                L_m=20                L_m=40                L_m=82                L_m=163            
+ 5.11e-06,5.11e-05     6.56+-0.07 [0.096]    6.85+-0.14 [0.089]    6.53+-0.19 [0.092]           --                       --                       --             
+ 2.01e-05,2.01e-04     8.00+-0.08 [0.107]    8.16+-0.18 [0.099]    7.54+-0.09 [0.102]    7.38+-0.08 [0.104]    7.27+-0.13 [0.105]           --             
+ 8.02e-05,8.02e-04     9.80+-0.16 [0.119]    9.60+-0.12 [0.112]    9.43+-0.11 [0.113]    8.90+-0.05 [0.115]    8.79+-0.04 [0.116]           --             
+ 3.33e-04,3.33e-03    12.49+-0.08 [0.135]   11.89+-0.16 [0.127]   11.35+-0.05 [0.129]   10.95+-0.07 [0.130]   10.74+-0.02 [0.130]   10.78+-0.04 [0.131] 
+   pair 2.01e-05: power of F against L_m over L_m=10..82: -0.046;  ratio largest/smallest scale 0.89  (L^-0.57 would give 0.30)
+   pair 8.02e-05: power of F against L_m over L_m=10..82: -0.041;  ratio largest/smallest scale 0.92  (L^-0.57 would give 0.30)
+   pair 3.33e-04: power of F against L_m over L_m=10..163: -0.028;  ratio largest/smallest scale 0.91  (L^-0.57 would give 0.20)
+
+speeds at T=0.012 (log10 v): [np.float64(-5.815), np.float64(-5.22), np.float64(-4.815), np.float64(-4.619), np.float64(-4.22), np.float64(-4.0), np.float64(-3.619), np.float64(-3.0), np.float64(-2.854), np.float64(-2.456), np.float64(-2.046)]
+
+T=0.012: friction F = [f(10v)-f(v)]/ln 10 at matched well speed, x1000 (block s.e.); in brackets the mean force of the pair
+   pair of speeds           L_m=10                L_m=20                L_m=40                L_m=82             
+ 1.00e-04,1.00e-03     9.46+-0.15 [0.085]    8.73+-0.13 [0.087]    8.82+-0.07 [0.087]    8.79+-0.09 [0.088] 
+   pair 1.00e-04: power of F against L_m over L_m=10..82: -0.025;  ratio largest/smallest scale 0.93  (L^-0.57 would give 0.30)
+
+stored runs, fixed rate of fall of margins (the comparison of cusp_numerics.md Sec. 11): F x1000 at L_m=10,20,40,82
+ T=0.008:    6.85+-0.14 [f=0.081]    7.54+-0.09 [f=0.094]    8.90+-0.05 [f=0.105]   10.74+-0.02 [f=0.118] 
+ T=0.012:    4.94+-0.10 [f=0.050]    6.16+-0.09 [f=0.058]    7.26+-0.10 [f=0.067]    8.79+-0.09 [f=0.078] 
+
+decomposition of the rise of the force from L_m=10 to 82 at fixed rate of fall of margins, T=0.008 (slow runs):
+  f(L=10,v=5.1e-6)=0.0811; f(L=10,v=3.3e-4)=0.1129; f(L=82,v=3.3e-4)=0.1180: total rise 0.0368 = speed at fixed scale 0.0318 (86 %) + scale at fixed speed 0.0050
+
+three disorder realisations, T=0.008, pair of speeds 3.33e-4, 3.33e-3: F x1000 (block s.e.) [force at the slower speed], L_m=10,20,40,82
+ seed 11:   11.89+-0.16 [0.1129]   11.35+-0.05 [0.1155]   10.95+-0.07 [0.1171]   10.74+-0.02 [0.1180]   ratio L=82/L=10: 0.90
+ seed 12:   11.79+-0.17 [0.1127]   11.30+-0.29 [0.1157]   11.02+-0.07 [0.1164]   10.83+-0.04 [0.1176]   ratio L=82/L=10: 0.92
+ seed 13:   12.07+-0.08 [0.1120]   11.17+-0.17 [0.1151]   10.98+-0.17 [0.1168]   10.66+-0.11 [0.1180]   ratio L=82/L=10: 0.88

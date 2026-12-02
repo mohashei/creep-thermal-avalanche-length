@@ -1,0 +1,12 @@
+N=6 box=8 Gam=1 cE=0.3 mu=0.3 sE=1 landscapes=60000 seed=11
+rest in S' (cone caps): 6509 ; rest in S+(cap_0=h): 6505 ; rest in S: 6109 ; basin of S touches the box top: 0
+sealing lemma: premises held 1956 times (+37 with the fixed thresholds); violations: 0
+maximum principle for the front: 18741 site checks, violations 0
+chain: P0(A_1), P0(A_2), P0(A_3) counts: 3516 826 123  ratios 0.2349 0.1489  against p_1 = 0.3829
+theorem: alpha=0.400, p_1=0.3829, condition 8 p_1^{A(r+1)} = 0.17201 <= Phibar(alpha+2 beta a) Phibar(alpha)^{2r} = 0.00651 : False
+   P(reach_0 >= 1 | rest) = 0.51072   bound 2 p_1^(k-1)/pref = 307.3826   intermediate bound p_1^(k-1) P0(R^S')/P0(R^S) = 1.06548
+   P(reach_0 >= 2 | rest) = 0.12735   bound 2 p_1^(k-1)/pref = 117.7045   intermediate bound p_1^(k-1) P0(R^S')/P0(R^S) = 0.40800
+   P(reach_0 >= 3 | rest) = 0.01899   bound 2 p_1^(k-1)/pref = 45.0720   intermediate bound p_1^(k-1) P0(R^S')/P0(R^S) = 0.15623
+   P(reach_0 >= 4 | rest) = 0.00278   bound 2 p_1^(k-1)/pref = 17.2592   intermediate bound p_1^(k-1) P0(R^S')/P0(R^S) = 0.05983
+   P(reach_0 >= 5 | rest) = 0.00033   bound 2 p_1^(k-1)/pref = 6.6090   intermediate bound p_1^(k-1) P0(R^S')/P0(R^S) = 0.02291
+   P(reach_0 >= 6 | rest) = 0.00000   bound 2 p_1^(k-1)/pref = 2.5307   intermediate bound p_1^(k-1) P0(R^S')/P0(R^S) = 0.00877

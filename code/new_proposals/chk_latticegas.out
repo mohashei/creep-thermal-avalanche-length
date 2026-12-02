@@ -1,0 +1,3 @@
+200 random sets of 1 to 6 sites on a ring of 12: largest |direct - formula| = 1.78e-15
+G0=0.33165  G1/G0=0.4987  G2/G0=0.2492  sum_j G_0j=0.99010 (1/(kap+m2)=0.99010)
+two-wall energy for D=1: kap^2 sum_r r G_r = 0.6564

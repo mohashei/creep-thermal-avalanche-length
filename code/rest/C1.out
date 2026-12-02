@@ -1,0 +1,13 @@
+law=exp N=64 kappa=1 c=0.5 m2=0.02 p=(0.5,2) samples=4000  G0=0.5698  hops per trigger=16.5
+excess margin e = x - max(0, Dmin/2 - d): mean 0.2508 (predicted 0.2500), variance 0.06265 (predicted 0.06250)
+  share with e > 0.10: 0.6722 (predicted 0.6703)
+  share with e > 0.25: 0.3687 (predicted 0.3679)
+  share with e > 0.50: 0.1366 (predicted 0.1353)
+  share with e > 1.00: 0.0184 (predicted 0.0183)
+correlation of e with d at the same site: -0.0018 ; of raw margin x with d: -0.0878
+correlation of e between neighbours: 0.0012 ; second neighbours: 0.0012 ; of raw margin x between neighbours: -0.0030 ; of d between neighbours: -0.1387
+correlation of small-margin indicators (e<0.1) between neighbours: 0.0046
+share of sites past the point Dmin/2: 0.7703
+triggers per site per unit of well advance: measured 0.06051 ; predicted r*2*lam*share = 0.06041
+naive standard error of the mean of e: 0.0005 (samples at one site are correlated in time; see blocks)
+mean of e by sample time: 0.2508 +- 0.0005

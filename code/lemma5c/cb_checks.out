@@ -1,0 +1,5 @@
+N=5 c=0.15 m2=0.05 lam=0.5 U/U1=3.0 : {'Rn': 1600, 'Rn_bad': 0, 'Rn_mov': np.int64(800), 'Rn_half_bad': 184, 'gap_nodes': 71, 'gap_bad': 0, 'trig_help': 13, 'short_top': 0, 'hs': 13, 'w_low': 0, 'w_up': 0}
+N=5 c=0.50 m2=0.05 lam=0.5 U/U1=3.0 : {'Rn': 1600, 'Rn_bad': 0, 'Rn_mov': np.int64(800), 'Rn_half_bad': 155, 'gap_nodes': 90, 'gap_bad': 0, 'trig_help': 35, 'short_top': 1, 'hs': 35, 'w_low': 0, 'w_up': 0}
+N=6 c=2.00 m2=0.05 lam=0.5 U/U1=3.5 : {'Rn': 1600, 'Rn_bad': 0, 'Rn_mov': np.int64(800), 'Rn_half_bad': 117, 'gap_nodes': 102, 'gap_bad': 0, 'trig_help': 42, 'short_top': 0, 'hs': 42, 'w_low': 0, 'w_up': 0}
+N=5 c=0.50 m2=0.20 lam=1.0 U/U1=1.6 : {'Rn': 1600, 'Rn_bad': 0, 'Rn_mov': np.int64(800), 'Rn_half_bad': 193, 'gap_nodes': 78, 'gap_bad': 0, 'trig_help': 25, 'short_top': 2, 'hs': 25, 'w_low': 0, 'w_up': 0}
+TOTAL {'Rn': 6400, 'Rn_bad': 0, 'Rn_mov': np.int64(3200), 'Rn_half_bad': 649, 'gap_nodes': 341, 'gap_bad': 0, 'trig_help': 115, 'short_top': 3, 'hs': 115, 'w_low': 0, 'w_up': 0}

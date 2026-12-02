@@ -1,0 +1,5 @@
+clock model (cusp.c mode 1, width sigma=0.00546 in margin) against zero temperature: shift of the mean lag, theta*A_clock, in units of sigma
+  m2      L_m    g=sigma/(theta u_m)   theta*A_clock/sigma (3 seeds)        Langevin x_U at dt=0.02    x_U - theta*A_clock
+  0.01     7.1       0.31            +0.033 +- 0.007                 0.0993                0.0991
+  0.003   12.9       0.53            -0.269 +- 0.004                 0.0975                0.0990
+  0.001   22.4       0.82            -0.664 +- 0.003                 0.0947                0.0983

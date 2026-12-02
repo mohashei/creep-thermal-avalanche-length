@@ -1,0 +1,27 @@
+N=8 c=0.15 m2=0.03 lam*Dm=0.5 U=3.00 U1: G0=0.7718 kappa*G0=0.7718 x_U=0.6684 Ds=1.7321 eps=0.3065  (4U1 limit ok: True)
+   L+helpers                                                    20
+   S                                                            4
+   b                                                            58
+   b_inside_basin_ok                                            58
+   lemma21_ok                                                   4344
+   motion_L+helpers                                             755.999
+   motion_S                                                     102.155
+   motion_b                                                     79.207
+   motion_simple                                                19020.2
+   nucleus_below_avalanche_ok                                   600
+   rest kept after lengthening a short width                    408
+   rest kept after shortening a short width                     83
+   rest lost by shortening a short width                        282
+   sandwich: state strictly ahead of the lower automaton        6
+   sandwich: state strictly behind the upper automaton          84
+   sandwich_ok                                                  600
+   simple                                                       518
+   sites_with_helpers(Theta>0)                                  445
+   sites_without_helpers                                        3899
+   surgery_done                                                 20
+   surgery (seal every site that hops in the basin, pull the cusp of the top site back): 20 cases
+      ratio S_after/S: min 0.713, quartiles 0.990 1.004 1.020, max 2.188 ; cases below 0.2: 0 ; above 5: 0
+      sum of S 756.00 ; sum of S_after 806.98 ; sealed sites per case: mean 1.05 max 2 ; log density ratio: mean -0.189 min -0.410
+      margin deficit Theta of the top site: mean 0.0403 max 0.1300 ; delay Theta/v_d of the sealed-only pass: mean 1.38 (mean advance of each site in that time: the same number)
+   example ('nm', -1) {'site': 7, 'd': array([ 0.002 , -0.6246, -0.9925, -1.141 , -0.3164, -0.1493, -0.0811,
+        0.1375]), 'first_widths': array([1.22  , 1.7793, 3.7991, 5.4003, 1.687 , 1.5157, 1.8691, 1.2052]), 'new_width': 1.1852}

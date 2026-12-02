@@ -1,0 +1,10 @@
+('kappa*G0=0.25', 'push c0*e/(m2 G0)', 'dominates') 548
+('kappa*G0=0.25', 'push e/(2 m2 G0)', 'FAILS') 10
+('kappa*G0=0.25', 'push e/(2 m2 G0)', 'dominates') 538
+('kappa*G0=0.32', 'push c0*e/(m2 G0)', 'dominates') 409
+('kappa*G0=0.32', 'push e/(2 m2 G0)', 'FAILS') 6
+('kappa*G0=0.32', 'push e/(2 m2 G0)', 'dominates') 403
+('kappa*G0=0.54', 'push c0*e/(m2 G0)', 'dominates') 584
+('kappa*G0=0.54', 'push e/(2 m2 G0)', 'dominates') 584
+('kappa*G0=0.73', 'push c0*e/(m2 G0)', 'dominates') 695
+('kappa*G0=0.73', 'push e/(2 m2 G0)', 'dominates') 695

@@ -1,0 +1,6 @@
+N=4 c=1 m2=0.1 dl=0.2 Gam=1 BR=0 RF=1.58 keep=0 Lmax=1200 T=100 dw=0.1 landscapes=150 (bad 0) mean advance per site=8.09
+jumps over a pass=93796, with saddle on >=2 sites=35912; searches=978235, mean nodes closed=88, overflow flag=0 (in rest tests 0, in the 3-Gamma pass search 0)
+redrawn ahead, still at rest: 3662 ; same final state: 3662 ; same whole trajectory: 3662
+landscapes in which an earlier state had examined cells that were redrawn: 96 of 150 (mean depth 5.5 cells); still-at-rest redraws in those: 1782, same trajectory: 1782
+redrawn ahead, not at rest: 446338 ; of those rerun, same final state: 0
+control (one cell behind redrawn): 150 ; final state changed: 77

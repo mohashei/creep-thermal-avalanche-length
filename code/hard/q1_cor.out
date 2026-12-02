@@ -1,0 +1,10 @@
+ring of 3, heights 0..4, 12 landscapes, 40 well positions each
+meet of all configurations at rest not at rest: 0
+(a) configurations with B_q: 273 ; of these not behind the state: 0
+(b) configurations tested for {state=q} = A_q and B_q: 7500 ; failures: 0
+(c) triples (u at rest, r at rest ahead, d in basin of u): 36048 ; failures: 0
+(d) state changes with an escaping pass at or below Gamma: 18 ; lowest saddle not below the next state: 0
+
+real	0m2.908s
+user	0m2.894s
+sys	0m0.004s

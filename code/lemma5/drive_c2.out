@@ -1,0 +1,35 @@
+N=8 c=2 m2=0.03 lam*Dm=0.5 U=3.00 U1: G0=0.3303 kappa*G0=0.3303 x_U=0.2860 Ds=1.7321 eps=0.3065  (4U1 limit ok: True)
+   L+helpers                                                    37
+   S                                                            13
+   S+helpers                                                    2
+   b                                                            46
+   b_inside_basin_ok                                            46
+   lemma21_ok                                                   1823
+   motion_L+helpers                                             1919.725
+   motion_S                                                     1061.748
+   motion_S+helpers                                             10.137
+   motion_b                                                     57.616
+   motion_simple                                                14880.183
+   nucleus_below_avalanche_ok                                   400
+   rest kept after lengthening a short width                    353
+   rest kept after shortening a short width                     17
+   rest lost by shortening a short width                        293
+   sandwich: state strictly ahead of the lower automaton        9
+   sandwich: state strictly behind the upper automaton          40
+   sandwich_ok                                                  400
+   simple                                                       302
+   sites_with_helpers(Theta>0)                                  343
+   sites_without_helpers                                        1480
+   surgery: compact trigger would cross a short parabola        3
+   surgery_done                                                 34
+   surgery (seal every site that hops in the basin, pull the cusp of the top site back): 34 cases
+      ratio S_after/S: min 0.019, quartiles 0.971 1.004 1.019, max 1.214 ; cases below 0.2: 2 ; above 5: 0
+      sum of S 1803.05 ; sum of S_after 1552.37 ; sealed sites per case: mean 1.03 max 2 ; log density ratio: mean -0.092 min -0.317
+      margin deficit Theta of the top site: mean 0.0976 max 0.2552 ; delay Theta/v_d of the sealed-only pass: mean 3.35 (mean advance of each site in that time: the same number)
+   example ('nm', -1) {'site': 3, 'd': array([ 0.2129,  0.3402,  0.3989,  0.4294, -0.0556,  0.4913,  0.747 ,
+       -0.5072]), 'first_widths': array([8.5977, 1.8616, 7.4804, 1.2824, 2.8805, 2.5901, 2.2288, 4.0358]), 'new_width': 1.2624}
+   example 114 {'top': 7, 'helpers': [(5, 1.0253707578832907)], 'sealed': [5], 'S': np.float64(110.60545519564043), 'S_after': np.float64(2.0691438742798574), 'hops': (np.int64(3), np.int64(4), np.int64(7), np.int64(4), np.int64(4), np.int64(5), np.int64(5), np.int64(6)), 'hops_after': (np.int64(0), np.int64(0), np.int64(0), np.int64(0), np.int64(0), np.int64(0), np.int64(0), np.int64(1)), 'd': array([3.0149, 0.1815, 0.4618, 1.0598, 3.0275, 0.3039, 0.5524, 0.7796]), 'first_widths': array([8.642 , 1.4053, 2.9642, 8.1763, 6.9407, 1.0254, 3.2394, 2.204 ]), 'new_first_widths': array([8.642 , 1.4053, 2.9642, 8.1763, 6.9407, 1.7321, 3.2394, 2.1312])}
+   example 351 {'top': 0, 'helpers': [(2, 1.3011065268976996)], 'sealed': [2], 'S': np.float64(41.10220505180897), 'S_after': np.float64(2.0217815226205036), 'hops': (np.int64(2), np.int64(2), np.int64(1), np.int64(2), np.int64(2), np.int64(1), np.int64(1), np.int64(1)), 'hops_after': (np.int64(1), np.int64(0), np.int64(0), np.int64(0), np.int64(0), np.int64(0), np.int64(0), np.int64(0)), 'd': array([ 0.7552,  0.6177,  0.389 ,  0.6715, -0.1159, -0.4512,  1.3254,
+        5.944 ]), 'first_widths': array([ 2.141 ,  2.8638,  1.3011,  3.1629,  1.6323,  3.3077,  5.4071,
+       13.6068]), 'new_first_widths': array([ 2.0824,  2.8638,  1.7321,  3.1629,  1.6323,  3.3077,  5.4071,
+       13.6068])}

@@ -1,0 +1,18 @@
+G0 = 0.77793, U1 = 0.09724, sum_j G_0j = 0.98039 (1/(kappa+m2) = 0.98039)
+Part 1: hop formula, largest error 2.58e-14 over 4000 random hops; hops inside the band: 695, of these wider than Ds: 0
+Part 2: U = 0.0486 = 0.5 U1, x_U = 0.2750, 2521 avalanches, 25495 hops, 3243 fixed-w samples of 32 sites
+  y = margin - max(x_U, z): mean 0.2496 (1/(2 lam) = 0.2500), variance 0.0617 (1/(2 lam)^2 = 0.0625), P(y>1/(2lam)) = 0.3675 (e^-1 = 0.3679), min 2.54e-06
+  the same for sites in the zone only: mean 0.2503 ; out of the zone: mean 0.2460 ; fraction in the zone p_z = 0.8341
+  correlation of y between neighbouring sites: -0.0271 (3243 samples)
+  triggers per site and unit w: 0.06565 ; formula v_d 2 lam p_z = 0.06542
+  mean avalanche size (sum of advances): 14.8721 ; formula kappa/(2 lam m2 p_z) = 14.9854
+  mean width of hopped parabolas: 1.4995 (Dm + 1/lam = 1.5000); hops per site and unit w 0.66393 (1/mean width = 0.66667)
+  density of (margin - x_U) below 0.005: 3.353 ; 2 lam p_z = 3.337
+  density of (margin - x_U) below 0.010: 3.314 ; 2 lam p_z = 3.337
+  density of (margin - x_U) below 0.020: 3.242 ; 2 lam p_z = 3.337
+Part 3: range of Theorem Q6.2 (condition a b e <= 1) and of the product bound with ratio theta < 1
+  c = 0.15, lam*Dm = 2.00: G0 = 0.778, sum of off-diagonal G = 0.202 ; a b e <= 1 up to U = 1.084 U1 (eps = 0.079); theta < 1 up to U = 1.077 U1
+  c = 0.15, lam*Dm = 0.50: G0 = 0.778, sum of off-diagonal G = 0.202 ; a b e <= 1 up to U = 3.267 U1 (eps = 0.332); theta < 1 up to U = 2.150 U1
+  c = 0.50, lam*Dm = 0.50: G0 = 0.570, sum of off-diagonal G = 0.411 ; a b e <= 1 up to U = 2.576 U1 (eps = 0.261); theta < 1 up to U = 2.375 U1
+  c = 2.00, lam*Dm = 0.50: G0 = 0.330, sum of off-diagonal G = 0.651 ; a b e <= 1 up to U = 2.285 U1 (eps = 0.226); theta < 1 up to U = 2.745 U1
+  c = 0.15, lam*Dm = 0.10: G0 = 0.778, sum of off-diagonal G = 0.202 ; a b e <= 1 up to U = 5.999 U1 (eps = 0.135); theta < 1 up to U = 5.999 U1

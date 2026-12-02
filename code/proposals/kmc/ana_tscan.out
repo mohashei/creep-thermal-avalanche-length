@@ -1,0 +1,28 @@
+L_m = 40 (N=512, m2=0.00125), one disorder realisation (seed 11).  S_dd = T/(df/dln v)
+
+T=0.006: v=1.9e-06:f=0.1027  v=6.5e-06:f=0.1099  v=2.25e-05:f=0.1176
+
+T=0.008: v=2.01e-05:f=0.0953  v=5.1e-05:f=0.1016  v=8.01e-05:f=0.1049  v=0.000201:f=0.1123  v=0.000333:f=0.1171  v=0.000801:f=0.1254  v=0.00333:f=0.1423
+
+T=0.01: v=0.00036:f=0.1009  v=0.001:f=0.1113  v=0.0027:f=0.1231
+
+T=0.012: v=2.4e-05:f=0.0674  v=0.00024:f=0.0841  v=0.0014:f=0.1015  v=0.0035:f=0.1129  v=0.009:f=0.1278
+
+T=0.014: v=0.0035:f=0.1014  v=0.0086:f=0.1156  v=0.021:f=0.1339
+
+activation volume S_dd(f;T) = T dln v/df (block s.e.)
+   T        f=0.105         f=0.110         f=0.115         f=0.120      
+ 0.006     1.05+-0.02      1.00+-0.00      0.95+-0.01      0.91+-0.03   
+ 0.008     1.06+-0.02      0.95+-0.03      0.90+-0.01      0.84+-0.01   
+ 0.010     1.00+-0.03      0.93+-0.02      0.87+-0.02      0.80+-0.02   
+ 0.012     1.01+-0.01      0.93+-0.01      0.85+-0.01      0.76+-0.01   
+ 0.014     0.93+-0.02      0.87+-0.01      0.81+-0.01      0.75+-0.01   
+
+Arrhenius: ln v at fixed force against 1/T; barrier U(f) from successive temperatures, and from a straight-line fit over all T
+f=0.105: U between successive T: 0.0805 0.0762 0.0743 0.0724   fit: U=0.0774, ln v0=0.18, max residual in ln v 0.08
+f=0.110: U between successive T: 0.0753 0.0702 0.0696 0.0656   fit: U=0.0718, ln v0=0.11, max residual in ln v 0.08
+f=0.115: U between successive T: 0.0693 0.0656 0.0647 0.0597   fit: U=0.0665, ln v0=0.03, max residual in ln v 0.07
+f=0.120: U between successive T: 0.0638 0.0606 0.0597 0.0549   fit: U=0.0613, ln v0=-0.07, max residual in ln v 0.06
+
+what growth of the nucleus with the avalanche would give: S_dd ~ l_av(T)^(2-z).  Over the range of T above (factor 2.33):
+   l_av ~ T^-1.33, power 0.57: factor 1.90;   l_av ~ T^-5.4: factor 13.6

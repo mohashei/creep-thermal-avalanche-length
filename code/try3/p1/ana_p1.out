@@ -1,0 +1,213 @@
+runs: m2=1e-06/seed1:1129av m2=1e-06/seed2:1150av m2=1e-06/seed3:1123av m2=3e-06/seed1:4257av m2=3e-06/seed2:4222av m2=3e-06/seed3:4379av m2=1e-05/seed1:4466av m2=1e-05/seed2:4569av m2=1e-05/seed3:4688av
+
+======== all curvatures pooled (as in ana0.py)
+
+-- mean mass outside the largest piece = 0.1:   values pooled over seeds, by extent bin (number of avalanches)
+   quantity             90( 3390)     181( 3296)     362( 3605)     714( 3082)    1355( 1555)    2599(  398)
+   delta                 0.001409      0.0009124      0.0004668      0.0002785      0.0001562      0.0001007
+   cuts                    0.9129          1.249          1.337           1.65            1.8          2.227
+   rho_mass                0.2935         0.3594         0.3354         0.3574         0.3402         0.4488
+   R_before                0.1422         0.1698         0.1601         0.1606          0.134          0.195
+   cuts_before             0.1903         0.2204         0.2033         0.1984         0.1638          0.241
+   rho_inside              0.2501         0.3015          0.283         0.2896         0.2658         0.3538
+   powers against extent, extents >= 350, per seed -> mean +- s.e. (3 seeds; bins used: [362, 716, 1363, 2651])
+      delta          -0.814 +- 0.043    (-0.78 -0.77 -0.90)
+      cuts           +0.216 +- 0.043    (+0.26 +0.26 +0.13)
+      rho_mass       +0.063 +- 0.084    (+0.13 +0.16 -0.10)
+      R_before       -0.051 +- 0.103    (+0.04 +0.07 -0.26)
+      cuts_before    -0.088 +- 0.096    (-0.05 +0.05 -0.27)
+      rho_inside     +0.012 +- 0.085    (+0.08 +0.11 -0.16)
+   powers from the pooled table: delta -0.790  cuts +0.247  rho_mass +0.125  R_before +0.062  cuts_before +0.048  rho_inside +0.089
+
+-- mean mass outside the largest piece = 0.3:   values pooled over seeds, by extent bin (number of avalanches)
+   quantity             90( 3390)     181( 3296)     362( 3605)     714( 3082)    1355( 1555)    2599(  398)
+   delta                 0.004848       0.003139       0.001604       0.001001      0.0005385      0.0003408
+   cuts                     4.128          5.732          6.082          7.693          8.116          10.06
+   rho_mass                 2.055          2.901          2.701          3.277          2.962          3.483
+   R_before                0.9954          1.356          1.279          1.442          1.215          1.511
+   cuts_before             0.9847          1.212          1.113          1.215          1.051          1.361
+   rho_inside               1.688          2.348          2.126          2.491          2.114          2.486
+   powers against extent, extents >= 350, per seed -> mean +- s.e. (3 seeds; bins used: [362, 716, 1363, 2651])
+      delta          -0.803 +- 0.013    (-0.83 -0.80 -0.78)
+      cuts           +0.237 +- 0.019    (+0.21 +0.23 +0.27)
+      rho_mass       +0.100 +- 0.029    (+0.04 +0.11 +0.14)
+      R_before       +0.049 +- 0.019    (+0.01 +0.07 +0.06)
+      cuts_before    +0.068 +- 0.018    (+0.04 +0.10 +0.06)
+      rho_inside     +0.046 +- 0.021    (+0.01 +0.05 +0.08)
+   powers from the pooled table: delta -0.803  cuts +0.239  rho_mass +0.102  R_before +0.051  cuts_before +0.070  rho_inside +0.047
+
+-- mean mass outside the largest piece = 0.5:   values pooled over seeds, by extent bin (number of avalanches)
+   quantity             90( 3390)     181( 3296)     362( 3605)     714( 3082)    1355( 1555)    2599(  398)
+   delta                  0.01018       0.005677       0.003473       0.001888       0.001179      0.0006778
+   cuts                     11.75          14.79          18.27          20.45          24.33          26.13
+   rho_mass                 7.859           9.61          12.58          12.68          14.24          13.82
+   R_before                 4.119          4.945          6.151           6.42          6.246          6.761
+   cuts_before              3.142          3.504          3.902          4.053          3.949          4.473
+   rho_inside               6.191          7.338          9.342          9.447          9.588          9.725
+   powers against extent, extents >= 350, per seed -> mean +- s.e. (3 seeds; bins used: [362, 716, 1363, 2651])
+      delta          -0.819 +- 0.010    (-0.83 -0.80 -0.83)
+      cuts           +0.190 +- 0.013    (+0.17 +0.21 +0.19)
+      rho_mass       +0.060 +- 0.020    (+0.03 +0.10 +0.05)
+      R_before       +0.037 +- 0.003    (+0.04 +0.03 +0.04)
+      cuts_before    +0.057 +- 0.000    (+0.06 +0.06 +0.06)
+      rho_inside     +0.020 +- 0.003    (+0.01 +0.02 +0.02)
+   powers from the pooled table: delta -0.819  cuts +0.190  rho_mass +0.060  R_before +0.039  cuts_before +0.059  rho_inside +0.021
+
+======== m2 = 1e-05 alone (L_m = 224)
+
+-- mean mass outside the largest piece = 0.1:   values pooled over seeds, by extent bin (number of avalanches)
+   quantity             91( 1680)     181( 1658)     360( 1857)     704( 1302)    1257(  342)
+   delta                 0.001382      0.0008727      0.0004501      0.0002731      0.0001519
+   cuts                    0.9191          1.252           1.31          1.644           1.61
+   rho_mass                0.2969         0.3575         0.3247         0.3499         0.2942
+   R_before                0.1445         0.1732         0.1499         0.1581         0.1066
+   cuts_before             0.1913         0.2289         0.1946         0.1962         0.1273
+   rho_inside              0.2524         0.3008         0.2691         0.2824         0.2209
+   powers against extent, extents >= 350, per seed -> mean +- s.e. (3 seeds; bins used: [360, 706, 1267])
+      delta          -0.866 +- 0.074    (-0.75 -0.84 -1.00)
+      cuts           +0.176 +- 0.081    (+0.28 +0.23 +0.02)
+      rho_mass       -0.068 +- 0.066    (+0.02 -0.03 -0.20)
+      R_before       -0.249 +- 0.078    (-0.10 -0.30 -0.35)
+      cuts_before    -0.315 +- 0.061    (-0.22 -0.30 -0.43)
+      rho_inside     -0.140 +- 0.092    (+0.03 -0.16 -0.29)
+   powers from the pooled table: delta -0.866  cuts +0.170  rho_mass -0.074  R_before -0.264  cuts_before -0.331  rho_inside -0.152
+
+-- mean mass outside the largest piece = 0.3:   values pooled over seeds, by extent bin (number of avalanches)
+   quantity             91( 1680)     181( 1658)     360( 1857)     704( 1302)    1257(  342)
+   delta                 0.004727       0.003029       0.001546      0.0009759      0.0005413
+   cuts                     4.106           5.66          5.862          7.522           7.38
+   rho_mass                 2.015          2.802          2.541          3.024          2.446
+   R_before                 0.987           1.31          1.213          1.329         0.9996
+   cuts_before             0.9914          1.183          1.066          1.161         0.9155
+   rho_inside               1.662          2.263          1.989          2.278          1.693
+   powers against extent, extents >= 350, per seed -> mean +- s.e. (3 seeds; bins used: [360, 706, 1267])
+      delta          -0.842 +- 0.045    (-0.80 -0.80 -0.93)
+      cuts           +0.183 +- 0.062    (+0.25 +0.24 +0.06)
+      rho_mass       -0.031 +- 0.065    (+0.03 +0.04 -0.16)
+      R_before       -0.156 +- 0.090    (+0.02 -0.28 -0.21)
+      cuts_before    -0.123 +- 0.093    (+0.06 -0.25 -0.18)
+      rho_inside     -0.129 +- 0.076    (+0.02 -0.17 -0.24)
+   powers from the pooled table: delta -0.836  cuts +0.189  rho_mass -0.023  R_before -0.148  cuts_before -0.116  rho_inside -0.120
+
+-- mean mass outside the largest piece = 0.5:   values pooled over seeds, by extent bin (number of avalanches)
+   quantity             91( 1680)     181( 1658)     360( 1857)     704( 1302)    1257(  342)
+   delta                 0.009779       0.005581       0.003364       0.001878        0.00122
+   cuts                     11.34          14.77           17.4          19.95          22.11
+   rho_mass                 7.448          9.473          11.68          11.75           11.6
+   R_before                 3.982          4.843          5.789          5.802          4.781
+   cuts_before              3.081          3.459          3.701          3.818          3.305
+   rho_inside                5.93          7.199           8.67          8.563           7.38
+   powers against extent, extents >= 350, per seed -> mean +- s.e. (3 seeds; bins used: [360, 706, 1267])
+      delta          -0.815 +- 0.011    (-0.80 -0.81 -0.84)
+      cuts           +0.191 +- 0.013    (+0.20 +0.21 +0.17)
+      rho_mass       -0.007 +- 0.015    (+0.01 +0.01 -0.04)
+      R_before       -0.155 +- 0.107    (+0.05 -0.31 -0.20)
+      cuts_before    -0.094 +- 0.119    (+0.12 -0.29 -0.12)
+      rho_inside     -0.129 +- 0.065    (-0.00 -0.21 -0.17)
+   powers from the pooled table: delta -0.814  cuts +0.192  rho_mass -0.005  R_before -0.149  cuts_before -0.087  rho_inside -0.126
+
+======== m2 = 3e-06 alone (L_m = 408)
+
+-- mean mass outside the largest piece = 0.1:   values pooled over seeds, by extent bin (number of avalanches)
+   quantity             90( 1364)     180( 1324)     363( 1423)     721( 1418)    1373(  936)    2525(  229)
+   delta                 0.001449      0.0009558      0.0004813      0.0002854      0.0001548             --
+   cuts                    0.9117          1.232          1.363          1.683          1.854             --
+   rho_mass                0.2895         0.3628         0.3431         0.3714         0.3483             --
+   R_before                0.1385         0.1708         0.1675         0.1645         0.1429             --
+   cuts_before             0.1872         0.2177         0.2099         0.2041         0.1753             --
+   rho_inside              0.2471         0.3042          0.295         0.3007         0.2755             --
+   powers against extent, extents >= 350, per seed -> mean +- s.e. (3 seeds; bins used: [366, 721, 1383, 2561])
+      delta          -0.847 +- 0.051    (-0.82 -0.78 -0.95)
+      cuts           +0.212 +- 0.053    (+0.22 +0.30 +0.12)
+      rho_mass       +0.035 +- 0.078    (+0.13 +0.10 -0.12)
+      R_before       -0.044 +- 0.127    (+0.20 -0.12 -0.21)
+      cuts_before    -0.089 +- 0.085    (+0.08 -0.13 -0.21)
+      rho_inside     -0.004 +- 0.085    (+0.13 +0.02 -0.16)
+   powers from the pooled table: delta -0.852  cuts +0.232  rho_mass +0.012  R_before -0.119  cuts_before -0.135  rho_inside -0.051
+
+-- mean mass outside the largest piece = 0.3:   values pooled over seeds, by extent bin (number of avalanches)
+   quantity             90( 1364)     180( 1324)     363( 1423)     721( 1418)    1373(  936)    2525(  229)
+   delta                 0.004989       0.003216       0.001653       0.001011      0.0005331      0.0003388
+   cuts                     4.132          5.693          6.292           7.81          8.225          9.889
+   rho_mass                 2.079          2.938          2.849          3.453          2.993          3.264
+   R_before                0.9759          1.368          1.333          1.538            1.2          1.422
+   cuts_before             0.9488          1.218          1.155          1.263          1.043          1.344
+   rho_inside               1.683          2.371          2.252          2.655           2.11          2.296
+   powers against extent, extents >= 350, per seed -> mean +- s.e. (3 seeds; bins used: [366, 721, 1383, 2561])
+      delta          -0.840 +- 0.024    (-0.81 -0.89 -0.82)
+      cuts           +0.211 +- 0.035    (+0.23 +0.14 +0.26)
+      rho_mass       +0.034 +- 0.031    (+0.05 -0.03 +0.08)
+      R_before       -0.030 +- 0.041    (+0.03 -0.01 -0.11)
+      cuts_before    +0.021 +- 0.041    (+0.07 +0.05 -0.06)
+      rho_inside     -0.035 +- 0.027    (+0.02 -0.07 -0.05)
+   powers from the pooled table: delta -0.834  cuts +0.218  rho_mass +0.042  R_before -0.009  cuts_before +0.040  rho_inside -0.026
+
+-- mean mass outside the largest piece = 0.5:   values pooled over seeds, by extent bin (number of avalanches)
+   quantity             90( 1364)     180( 1324)     363( 1423)     721( 1418)    1373(  936)    2525(  229)
+   delta                  0.01051       0.005784       0.003561       0.001892       0.001165       0.000699
+   cuts                     12.01          14.71          19.05          20.84          24.43          26.18
+   rho_mass                 8.105          9.699          13.45          13.31          14.28          13.24
+   R_before                 4.073          4.972          6.478          6.768          6.268          6.353
+   cuts_before              3.075           3.51          4.098          4.185          3.953          4.385
+   rho_inside               6.254          7.384          9.995          9.944          9.621          9.148
+   powers against extent, extents >= 350, per seed -> mean +- s.e. (3 seeds; bins used: [366, 721, 1383, 2561])
+      delta          -0.832 +- 0.009    (-0.81 -0.84 -0.84)
+      cuts           +0.172 +- 0.002    (+0.17 +0.18 +0.17)
+      rho_mass       +0.003 +- 0.011    (+0.01 +0.02 -0.02)
+      R_before       -0.027 +- 0.004    (-0.02 -0.03 -0.03)
+      cuts_before    +0.016 +- 0.010    (-0.00 +0.03 +0.02)
+      rho_inside     -0.048 +- 0.006    (-0.04 -0.06 -0.05)
+   powers from the pooled table: delta -0.831  cuts +0.172  rho_mass +0.004  R_before -0.021  cuts_before +0.022  rho_inside -0.046
+
+======== m2 = 1e-06 alone (L_m = 707)
+
+-- mean mass outside the largest piece = 0.1:   values pooled over seeds, by extent bin (number of avalanches)
+   quantity             90(  346)     182(  314)     361(  325)     725(  362)    1426(  277)    2703(  169)
+   delta                 0.001391      0.0009429      0.0005174      0.0002728      0.0001673      0.0001066
+   cuts                    0.8884          1.301          1.421          1.561          1.872          2.363
+   rho_mass                0.2927          0.355         0.3792         0.3348          0.379         0.4863
+   R_before                0.1446         0.1504          0.193         0.1564         0.1391         0.2101
+   cuts_before              0.196         0.1893         0.2326         0.1873         0.1711          0.271
+   rho_inside              0.2504         0.2957         0.3257         0.2757         0.2957         0.3777
+   powers against extent, extents >= 350, per seed -> mean +- s.e. (3 seeds; bins used: [357, 733, 1427, 2775])
+      delta          -0.767 +- 0.038    (-0.71 -0.84 -0.75)
+      cuts           +0.261 +- 0.024    (+0.30 +0.22 +0.26)
+      rho_mass       +0.100 +- 0.046    (+0.13 +0.16 +0.01)
+      R_before       -0.173 +- 0.247    (-0.39 +0.32 -0.45)
+      cuts_before    -0.134 +- 0.211    (-0.31 +0.29 -0.38)
+      rho_inside     +0.015 +- 0.073    (-0.05 +0.16 -0.06)
+   powers from the pooled table: delta -0.779  cuts +0.253  rho_mass +0.127  R_before +0.016  cuts_before +0.050  rho_inside +0.074
+
+-- mean mass outside the largest piece = 0.3:   values pooled over seeds, by extent bin (number of avalanches)
+   quantity             90(  346)     182(  314)     361(  325)     725(  362)    1426(  277)    2703(  169)
+   delta                 0.004927       0.003183       0.001746       0.001008       0.000553      0.0003432
+   cuts                     4.242          5.899          6.516          7.599          8.658          10.28
+   rho_mass                 2.182          2.977          3.076          3.366          3.506          3.784
+   R_before                 1.113          1.437          1.448          1.431          1.533          1.634
+   cuts_before              1.089          1.267          1.209           1.18          1.244          1.384
+   rho_inside               1.847           2.47          2.442          2.529          2.659          2.747
+   powers against extent, extents >= 350, per seed -> mean +- s.e. (3 seeds; bins used: [357, 733, 1427, 2775])
+      delta          -0.825 +- 0.026    (-0.88 -0.80 -0.80)
+      cuts           +0.213 +- 0.041    (+0.13 +0.25 +0.25)
+      rho_mass       +0.086 +- 0.057    (-0.03 +0.16 +0.12)
+      R_before       +0.038 +- 0.096    (-0.15 +0.16 +0.10)
+      cuts_before    +0.050 +- 0.097    (-0.14 +0.20 +0.09)
+      rho_inside     +0.042 +- 0.074    (-0.11 +0.13 +0.11)
+   powers from the pooled table: delta -0.816  cuts +0.223  rho_mass +0.099  R_before +0.064  cuts_before +0.067  rho_inside +0.060
+
+-- mean mass outside the largest piece = 0.5:   values pooled over seeds, by extent bin (number of avalanches)
+   quantity             90(  346)     182(  314)     361(  325)     725(  362)    1426(  277)    2703(  169)
+   delta                  0.01061       0.005737       0.003693        0.00191       0.001179      0.0006531
+   cuts                     12.83          15.23          19.88          20.68          26.39          26.05
+   rho_mass                 8.608          9.943          14.19          13.62          17.04          14.46
+   R_before                 4.809          5.377          6.855          7.284          7.779          7.173
+   cuts_before              3.688          3.711          4.195          4.376          4.648          4.543
+   rho_inside                6.98          7.885          10.49          10.71          11.94          10.37
+   powers against extent, extents >= 350, per seed -> mean +- s.e. (3 seeds; bins used: [357, 733, 1427, 2775])
+      delta          -0.848 +- 0.014    (-0.86 -0.82 -0.86)
+      cuts           +0.154 +- 0.012    (+0.14 +0.18 +0.14)
+      rho_mass       +0.036 +- 0.031    (+0.01 +0.10 +0.00)
+      R_before       +0.020 +- 0.026    (+0.02 +0.07 -0.02)
+      cuts_before    +0.036 +- 0.031    (+0.03 +0.09 -0.01)
+      rho_inside     +0.002 +- 0.024    (-0.01 +0.05 -0.03)
+   powers from the pooled table: delta -0.846  cuts +0.157  rho_mass +0.043  R_before +0.031  cuts_before +0.045  rho_inside +0.012

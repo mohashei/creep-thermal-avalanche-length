@@ -1,0 +1,17 @@
+fit of ln v(T) at fixed force:  ln v = c - U/T - p ln T      (p = exponent of the prefactor T^-p; four blocks of the window -> mean +- s.e.)
+-- all five T: [0.006, 0.008, 0.01, 0.012, 0.014]
+   f=0.105:  p =  1.47 +- 0.35   U = 0.0903 +- 0.0025   r.m.s. residual in ln v with p fixed at 0, 2, 10: 0.055, 0.021, 0.314
+   f=0.110:  p =  1.57 +- 0.29   U = 0.0856 +- 0.0020   r.m.s. residual in ln v with p fixed at 0, 2, 10: 0.059, 0.020, 0.311
+   f=0.115:  p =  1.41 +- 0.22   U = 0.0789 +- 0.0016   r.m.s. residual in ln v with p fixed at 0, 2, 10: 0.052, 0.023, 0.316
+   f=0.120:  p =  1.27 +- 0.11   U = 0.0725 +- 0.0010   r.m.s. residual in ln v with p fixed at 0, 2, 10: 0.047, 0.028, 0.321
+-- without T=0.014: [0.006, 0.008, 0.01, 0.012]
+   f=0.105:  p =  1.70 +- 0.46   U = 0.0921 +- 0.0033   r.m.s. residual in ln v with p fixed at 0, 2, 10: 0.045, 0.010, 0.215
+   f=0.110:  p =  1.71 +- 0.34   U = 0.0867 +- 0.0024   r.m.s. residual in ln v with p fixed at 0, 2, 10: 0.046, 0.014, 0.216
+   f=0.115:  p =  1.34 +- 0.24   U = 0.0783 +- 0.0019   r.m.s. residual in ln v with p fixed at 0, 2, 10: 0.035, 0.019, 0.225
+   f=0.120:  p =  1.15 +- 0.19   U = 0.0716 +- 0.0019   r.m.s. residual in ln v with p fixed at 0, 2, 10: 0.031, 0.023, 0.230
+-- without T=0.006: [0.008, 0.01, 0.012, 0.014]
+   f=0.105:  p =  0.93 +- 0.12   U = 0.0844 +- 0.0018   r.m.s. residual in ln v with p fixed at 0, 2, 10: 0.016, 0.018, 0.155
+   f=0.110:  p =  0.97 +- 0.28   U = 0.0792 +- 0.0026   r.m.s. residual in ln v with p fixed at 0, 2, 10: 0.018, 0.019, 0.155
+   f=0.115:  p =  1.24 +- 0.44   U = 0.0771 +- 0.0042   r.m.s. residual in ln v with p fixed at 0, 2, 10: 0.022, 0.015, 0.150
+   f=0.120:  p =  1.22 +- 0.40   U = 0.0719 +- 0.0039   r.m.s. residual in ln v with p fixed at 0, 2, 10: 0.022, 0.015, 0.150
+statistical error of ln v at fixed force is about (s.e. of f)/F = 0.0006/0.009 = 0.07

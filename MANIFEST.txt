@@ -1,0 +1,347 @@
+MANIFEST, 2 December 2026
+
+Included (bytes, path):
+    18519  00_READ_FIRST.md
+     2361  code/hard/README.txt
+     4348  code/hard/grid.py
+      482  code/hard/q1_cor.out
+     5126  code/hard/q1_cor.py
+      820  code/hard/q2_const.out
+     1592  code/hard/q2_const.py
+     5149  code/hard/q2_seal.py
+     1321  code/hard/q2_seal_a.out
+     1327  code/hard/q2_seal_b.out
+     1368  code/hard/q2_seal_c.out
+     1329  code/hard/q2_seal_d.out
+     1082  code/hard/q3_assoc.out
+     5931  code/hard/q3_assoc.py
+     3469  code/hard/q4_nowall.out
+     4269  code/hard/q4_nowall.py
+     1953  code/hard/q6_cusp.out
+     6109  code/hard/q6_cusp.py
+     6277  code/hyp/ana_hyp.out
+     6389  code/hyp/ana_hyp.py
+    11696  code/hyp/droplet3rf.c
+      367  code/hyp/jobsA.sh
+      342  code/hyp/jobsB.sh
+      275  code/hyp/jobsC.sh
+      681  code/hyp/logA.txt
+        0  code/hyp/logB.txt
+      305  code/hyp/logC.txt
+       67  code/lemma5/brute.out
+      156  code/lemma5/claimF.out
+     3045  code/lemma5/claimF.py
+     7968  code/lemma5/cusp_exact.py
+     8432  code/lemma5/drive.py
+     2239  code/lemma5/drive_c0.15.out
+     3147  code/lemma5/drive_c0.5.out
+     3796  code/lemma5/drive_c2.out
+       82  code/lemma5/gridF.out
+     2225  code/lemma5/gridF.py
+      543  code/lemma5/pushpull.out
+     2009  code/lemma5/pushpull.py
+      637  code/lemma5/run_all.sh
+      616  code/lemma5/sts_check.out
+     2217  code/lemma5/sts_check.py
+      129  code/lemma5b/automaton_check.out
+     4503  code/lemma5b/automaton_check.py
+     5881  code/lemma5b/chain.py
+     1180  code/lemma5b/lemmaR_check.out
+     3149  code/lemma5b/lemmaR_check.py
+     2841  code/lemma5b/t1_counter.out
+     4480  code/lemma5b/t1_counter.py
+      601  code/lemma5b/t1_design.out
+     2087  code/lemma5b/t1_design.py
+     1552  code/lemma5b/t1_static.out
+     2516  code/lemma5b/t1_static.py
+     1366  code/lemma5b/window_check.out
+     3191  code/lemma5b/window_check.py
+     1003  code/lemma5c/cb_checks.out
+     4046  code/lemma5c/cb_checks.py
+     5881  code/lemma5c/chain.py
+     5807  code/lemma6/check_frame_mf.py
+    10157  code/lemma6/check_lemmas.py
+     4866  code/lemma6/check_one_particle.py
+     9944  code/lemma6/check_part2.py
+    14214  code/lemma6b/hunt.py
+     1239  code/lemma6b/rn_out.txt
+     4480  code/lemma6b/rn_selfconsistent.py
+     2072  code/lemma6b/show_example.py
+     4579  code/lemma6b/toy_arrhenius.py
+     3163  code/lemma6b/toy_series.py
+     2519  code/msrf/ana_ms.out
+     3479  code/msrf/ana_ms.py
+     1445  code/msrf/ana_window.out
+     1894  code/msrf/ana_window.py
+      455  code/msrf/jobs1.sh
+      336  code/msrf/jobs2.sh
+      133  code/msrf/jobs3.sh
+      265  code/msrf/jobs4.sh
+     9275  code/msrf/msrf.c
+    86016  code/msrf/s16_m0.0015625.out
+   163840  code/msrf/s16_m0.003125.out
+   135168  code/msrf/u16_m0.00625.out
+   192512  code/msrf/w4_m0.003125.out
+    57344  code/msrf/w6_m0.003125.out
+    86016  code/msrf/w6_m0.0125.out
+     3180  code/new_proposals/breakup_two_var.out
+     2503  code/new_proposals/breakup_two_var.py
+      219  code/new_proposals/chk_latticegas.out
+     1609  code/new_proposals/chk_latticegas.py
+     1446  code/new_proposals/chk_matched_force.out
+     1900  code/new_proposals/chk_matched_force.py
+     1255  code/new_proposals/chk_prefactor.out
+     2534  code/new_proposals/chk_prefactor.py
+     2741  code/new_proposals/hier_two_var.out
+     1468  code/new_proposals/hier_two_var.py
+     1284  code/new_proposals/lam/ana_lam.out
+     2446  code/new_proposals/lam/ana_lam.py
+      428  code/new_proposals/lam/calib.out
+      686  code/new_proposals/lam/calib.py
+     7340  code/new_proposals/lam/cusp_lam.c
+     6755  code/new_proposals/lam/cusp_orig.c
+      721  code/new_proposals/lam/dis.h
+      418  code/new_proposals/lam/jobs.sh
+      173  code/new_proposals/lam/l_test.cl
+      172  code/new_proposals/lam/o_test.cl
+      178  code/new_proposals/lam/r_A_s1_l1.cl
+      179  code/new_proposals/lam/r_A_s1_l10.cl
+      180  code/new_proposals/lam/r_A_s1_l150.cl
+      179  code/new_proposals/lam/r_A_s1_l50.cl
+      179  code/new_proposals/lam/r_A_s2_l1.cl
+      179  code/new_proposals/lam/r_A_s2_l10.cl
+      179  code/new_proposals/lam/r_A_s2_l150.cl
+      178  code/new_proposals/lam/r_A_s2_l50.cl
+      179  code/new_proposals/lam/r_A_s3_l1.cl
+      178  code/new_proposals/lam/r_A_s3_l10.cl
+      178  code/new_proposals/lam/r_A_s3_l150.cl
+      177  code/new_proposals/lam/r_A_s3_l50.cl
+      176  code/new_proposals/lam/r_B_s1_l1.cl
+      176  code/new_proposals/lam/r_B_s1_l10.cl
+      174  code/new_proposals/lam/r_B_s1_l150.cl
+      180  code/new_proposals/lam/r_B_s1_l50.cl
+      177  code/new_proposals/lam/r_B_s2_l1.cl
+      177  code/new_proposals/lam/r_B_s2_l10.cl
+      178  code/new_proposals/lam/r_B_s2_l150.cl
+      178  code/new_proposals/lam/r_B_s2_l50.cl
+      177  code/new_proposals/lam/r_B_s3_l1.cl
+      177  code/new_proposals/lam/r_B_s3_l10.cl
+      177  code/new_proposals/lam/r_B_s3_l150.cl
+      180  code/new_proposals/lam/r_B_s3_l50.cl
+     1264  code/new_proposals/lam/z_A_s1.sum
+     1260  code/new_proposals/lam/z_A_s2.sum
+     1262  code/new_proposals/lam/z_A_s3.sum
+     1254  code/new_proposals/lam/z_B_s1.sum
+     1253  code/new_proposals/lam/z_B_s2.sum
+     1255  code/new_proposals/lam/z_B_s3.sum
+      700  code/new_proposals/ou/ou_N64_b6.out
+      701  code/new_proposals/ou/ou_N64_b8.out
+      699  code/new_proposals/ou/ou_N8_b6.out
+      701  code/new_proposals/ou/ou_N8_b8.out
+     2801  code/new_proposals/ou/ou_all.out
+     2898  code/new_proposals/ou/ouexit.c
+     6097  code/new_proposals/xi/ana_xi.out
+     2444  code/new_proposals/xi/ana_xi.py
+      721  code/new_proposals/xi/dis.h
+     3510  code/new_proposals/xi/kmc_orig.c
+     6086  code/new_proposals/xi/kmc_xi.c
+    11152  code/new_proposals/xi/x_T0.006.out
+    11249  code/new_proposals/xi/x_T0.007.out
+    11168  code/new_proposals/xi/x_T0.008.out
+    11516  code/new_proposals/xi/x_T0.010.out
+    11610  code/new_proposals/xi/x_T0.012.out
+    11639  code/new_proposals/xi/x_T0.014.out
+     5858  code/proposals/kmc/ana_grid.out
+     2523  code/proposals/kmc/ana_grid.py
+     3328  code/proposals/kmc/ana_matched.out
+     5021  code/proposals/kmc/ana_matched.py
+     1885  code/proposals/kmc/ana_prefactor.out
+     2164  code/proposals/kmc/ana_prefactor.py
+     1829  code/proposals/kmc/ana_tscan.out
+     2761  code/proposals/kmc/ana_tscan.py
+     1899  code/proposals/kmc/jobs_T008.txt
+      260  code/proposals/kmc/jobs_T012.txt
+      537  code/proposals/kmc/jobs_Tscan.txt
+      664  code/proposals/kmc/jobs_seed.txt
+     7629  code/proposals/kmc/runs_T008.out
+     1082  code/proposals/kmc/runs_T012.out
+     2213  code/proposals/kmc/runs_Tscan.out
+     2879  code/proposals/kmc/runs_seed.out
+     3558  code/proposals/rf/ana_rf.out
+     2291  code/proposals/rf/ana_rf.py
+     1956  code/proposals/rf/ana_rf2.py
+      630  code/proposals/rf/batch_rf.sh
+     8287  code/proposals/rf/droplet2rf.c
+      579  code/proposals/rf/log_rf.txt
+     4316  code/proposals/timing/timing_checks.out
+     5466  code/proposals/timing/timing_checks.py
+      691  code/rest/B1.out
+      693  code/rest/B3.out
+      998  code/rest/C1.out
+      998  code/rest/C2.out
+      636  code/rest/C3.out
+      998  code/rest/C4.out
+      751  code/rest/R1.out
+      678  code/rest/R2.out
+      753  code/rest/R3.out
+      678  code/rest/R4.out
+     1495  code/rest/ana_obs.py
+     5120  code/rest/cuspmargins.py
+      590  code/rest/queue.sh
+    12389  code/rest/restlemma.c
+     3344  code/seed/envelope_check.py
+     4316  code/timing/timing_checks.out
+     5466  code/timing/timing_checks.py
+    17784  code/try3/p1/ana_p1.out
+     3692  code/try3/p1/ana_p1.py
+     7117  code/try3/p1/cusp_p1.c
+      721  code/try3/p1/dis.h
+      372  code/try3/p1/jobs_p1.txt
+     1298  code/try3/p1/z_m1e-5_s1.sum
+     1299  code/try3/p1/z_m1e-5_s2.sum
+     1299  code/try3/p1/z_m1e-5_s3.sum
+     1319  code/try3/p1/z_m1e-6_s1.sum
+     1318  code/try3/p1/z_m1e-6_s2.sum
+     1316  code/try3/p1/z_m1e-6_s3.sum
+     1320  code/try3/p1/z_m3e-6_s1.sum
+     1321  code/try3/p1/z_m3e-6_s2.sum
+     1320  code/try3/p1/z_m3e-6_s3.sum
+     4831  code/try3/p2/ana_p2.out
+     6187  code/try3/p2/ana_p2.py
+      721  code/try3/p2/dis.h
+      330  code/try3/p2/jobs_p2A.sh
+      306  code/try3/p2/jobs_p2B.sh
+      702  code/try3/p2/jobs_p2c.sh
+     6273  code/try3/p2/kmc_xi4.c
+    23454  code/try3/p2/y_L40_T0.0055_s11.out
+    23387  code/try3/p2/y_L40_T0.0055_s12.out
+    23194  code/try3/p2/y_L40_T0.0055_s13.out
+    23409  code/try3/p2/y_L40_T0.005_s11.out
+    23614  code/try3/p2/y_L40_T0.005_s12.out
+    23206  code/try3/p2/y_L40_T0.006_s11.out
+    23533  code/try3/p2/y_L40_T0.006_s12.out
+    23387  code/try3/p2/y_L40_T0.006_s13.out
+     3536  code/try3/p3/L_T1e-3_v1e-4_dt0.002_s1
+     3536  code/try3/p3/L_T1e-3_v1e-4_dt0.005_s1
+     3536  code/try3/p3/L_T1e-3_v1e-4_dt0.01_s1
+     3536  code/try3/p3/L_T1e-3_v1e-4_dt0.01_s2
+     3536  code/try3/p3/L_T1e-3_v1e-4_dt0.02_s1
+     3536  code/try3/p3/L_T1e-3_v1e-4_dt0.02_s2
+     3536  code/try3/p3/L_T1e-3_v1e-4_dt0.05_s1
+     3536  code/try3/p3/L_T1e-3_v1e-4_dt0.05_s2
+     3536  code/try3/p3/L_T1e-3_v1e-4_dt0.1_s1
+     3536  code/try3/p3/L_T1e-3_v1e-4_dt0.1_s2
+     3536  code/try3/p3/L_T1e-3_v1e-5_dt0.01_s1
+     3536  code/try3/p3/L_T1e-3_v1e-5_dt0.02_s1
+     3536  code/try3/p3/L_T1e-3_v1e-5_dt0.05_s1
+     3536  code/try3/p3/L_T1e-3_v1e-5_dt0.1_s1
+    11696  code/try3/p3/M_N128_m0.003
+    35216  code/try3/p3/M_N256_m0.001
+     3536  code/try3/p3/M_N256_m0.01
+     2407  code/try3/p3/ana_p3.out
+     3128  code/try3/p3/ana_p3.py
+      582  code/try3/p3/ana_p3b.out
+     1357  code/try3/p3/ana_p3b.py
+      558  code/try3/p3/ana_p3c.out
+     1261  code/try3/p3/c0_m1_s1.sum
+     1260  code/try3/p3/c0_m1_s2.sum
+     1261  code/try3/p3/c0_m1_s3.sum
+     1254  code/try3/p3/c0_m3_s1.sum
+     1253  code/try3/p3/c0_m3_s2.sum
+     1253  code/try3/p3/c0_m3_s3.sum
+     1241  code/try3/p3/c0_s1.sum
+     1240  code/try3/p3/c0_s2.sum
+     1242  code/try3/p3/c0_s3.sum
+      180  code/try3/p3/c1_m1_s1.cl
+      181  code/try3/p3/c1_m1_s2.cl
+      180  code/try3/p3/c1_m1_s3.cl
+      181  code/try3/p3/c1_m3_s1.cl
+      181  code/try3/p3/c1_m3_s2.cl
+      181  code/try3/p3/c1_m3_s3.cl
+      179  code/try3/p3/c1_sg0.00493_s1.cl
+      179  code/try3/p3/c1_sg0.00493_s2.cl
+      179  code/try3/p3/c1_sg0.00493_s3.cl
+      180  code/try3/p3/c1_sg0.00546_s1.cl
+      180  code/try3/p3/c1_sg0.00546_s2.cl
+      179  code/try3/p3/c1_sg0.00546_s3.cl
+      721  code/try3/p3/dis.h
+      536  code/try3/p3/jobs_p3.sh
+      534  code/try3/p3/jobs_p3b.sh
+     1909  code/try3/p3/lang.c
+    16864  code/try3/p3/z128m3.tr
+    50576  code/try3/p3/z256m1.tr
+     5488  code/try3/p3/z256m10.tr
+     5488  code/try3/p3/z64.tr
+    26840  notes/conditioning_on_rest.md
+    18318  notes/friction_identity_tested.md
+    63319  notes/hard_questions.md
+    58352  notes/literature_approaches.md
+    44357  notes/new_proposals.md
+    25359  notes/nuclei_in_the_order.md
+    31438  notes/proposals_worked.md
+    18156  notes/seed_conditional_bounds.md
+    47287  notes/step5_CB_attempt.md
+    59324  notes/step5_helpers_attempt.md
+    66666  notes/step5_weak_form_attempt.md
+    80489  notes/step6_aftershock_attempt.md
+    23344  notes/step6_field_theory.md
+    70760  notes/step6_lower_bound.md
+    62662  notes/step6_lower_bound_part2.md
+    82534  notes/step6_timing_without_seed.md
+    23030  notes/three_tried.md
+
+Total included: 288 files, 2486477 bytes (before this manifest).
+
+Left out (bytes, path, reason). These are in the earlier packages
+creep_proposals_round2.zip, creep_proposals_round3.zip, friction_identity_code.zip:
+  1226025  code/hyp/A_br_G0.8.out  [raw output over 200 KB]
+  1227597  code/hyp/A_br_G0.9.out  [raw output over 200 KB]
+  1230677  code/hyp/A_br_G1.1.out  [raw output over 200 KB]
+  1232257  code/hyp/A_br_G1.2.out  [raw output over 200 KB]
+  1204456  code/hyp/A_rf_G0.8.out  [raw output over 200 KB]
+  1207529  code/hyp/A_rf_G0.9.out  [raw output over 200 KB]
+  1209627  code/hyp/A_rf_G1.0.out  [raw output over 200 KB]
+  1211294  code/hyp/A_rf_G1.1.out  [raw output over 200 KB]
+  1213076  code/hyp/A_rf_G1.2.out  [raw output over 200 KB]
+   479232  code/hyp/B_br_m0.01.out  [raw output over 200 KB]
+   487424  code/hyp/B_br_m0.04.out  [raw output over 200 KB]
+   417792  code/hyp/B_br_m0.08.out  [raw output over 200 KB]
+   393216  code/hyp/B_rf_m0.0025.out  [raw output over 200 KB]
+   573440  code/hyp/B_rf_m0.005.out  [raw output over 200 KB]
+   815104  code/hyp/B_rf_m0.01.out  [raw output over 200 KB]
+  1060864  code/hyp/B_rf_m0.04.out  [raw output over 200 KB]
+  1089536  code/hyp/B_rf_m0.08.out  [raw output over 200 KB]
+   992983  code/hyp/C_rf_m005_G0.8.out  [raw output over 200 KB]
+   996235  code/hyp/C_rf_m005_G0.9.out  [raw output over 200 KB]
+   998864  code/hyp/C_rf_m005_G1.0.out  [raw output over 200 KB]
+  1001670  code/hyp/C_rf_m005_G1.1.out  [raw output over 200 KB]
+   700416  code/hyp/C_rf_m005_G1.2.out  [raw output over 200 KB]
+   221184  code/msrf/s16_m0.00625.out  [raw output over 200 KB]
+   290816  code/msrf/s16_m0.0125.out  [raw output over 200 KB]
+   348160  code/msrf/s16_m0.025.out  [raw output over 200 KB]
+   368640  code/msrf/s16_m0.05.out  [raw output over 200 KB]
+   233472  code/msrf/u16_m0.0125.out  [raw output over 200 KB]
+   225280  code/msrf/w4_m0.0125.out  [raw output over 200 KB]
+  1022959  code/proposals/rf/rf_N1.out  [raw output over 200 KB]
+   987136  code/proposals/rf/rf_N16_W5.out  [raw output over 200 KB]
+  1431353  code/proposals/rf/rf_N2.out  [raw output over 200 KB]
+  1504590  code/proposals/rf/rf_N3.out  [raw output over 200 KB]
+  1105920  code/proposals/rf/rf_N32_W5.out  [raw output over 200 KB]
+  1570709  code/proposals/rf/rf_N4.out  [raw output over 200 KB]
+   904102  code/proposals/rf/rf_N6.out  [raw output over 200 KB]
+  1084858  code/proposals/rf/rf_c4_N16_W5.out  [raw output over 200 KB]
+  1574763  code/proposals/rf/rf_c4_N4.out  [raw output over 200 KB]
+   328871  code/proposals/rf/rf_m005_N16_W5.out  [raw output over 200 KB]
+   663641  code/rest/B1.obs  [raw output over 200 KB]
+   679148  code/rest/B3.obs  [raw output over 200 KB]
+  1895280  code/try3/p1/z_m1e-5_s1.av  [raw output over 200 KB]
+  1938104  code/try3/p1/z_m1e-5_s2.av  [raw output over 200 KB]
+  1988560  code/try3/p1/z_m1e-5_s3.av  [raw output over 200 KB]
+   481664  code/try3/p1/z_m1e-6_s1.av  [raw output over 200 KB]
+   491840  code/try3/p1/z_m1e-6_s2.av  [raw output over 200 KB]
+   480816  code/try3/p1/z_m1e-6_s3.av  [raw output over 200 KB]
+  1804968  code/try3/p1/z_m3e-6_s1.av  [raw output over 200 KB]
+  1790552  code/try3/p1/z_m3e-6_s2.av  [raw output over 200 KB]
+  1857120  code/try3/p1/z_m3e-6_s3.av  [raw output over 200 KB]
+
+Left out: 49 files, 48243820 bytes.

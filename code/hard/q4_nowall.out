@@ -1,0 +1,43 @@
+block of 1 site(s), V = 10, c = 1: L must reach 14 steps; block response at that point (2,)
+   cell cost of R: 1.800 (alone R costs 2.800, far above the pass)
+   lowest escaping pass: height 0.9857, saddle (L, block, R) = (13, 2, 1), ends at (13, 2, 2)
+   just below that height the state is at rest: min energy on the basin = 0.0000 over 17 configurations; max energy 0.2000
+   with block site 1 frozen: lowest escaping pass = 2.800
+   with R frozen: None
+   with L frozen: 2.800
+   cell costs of L (elastic terms removed), first and last five: ['-0.99', '-2.99', '-4.99', '-6.99', '-8.99'] ... ['-18.99', '-20.99', '-21.99', '-23.99', '-24.99']
+block of 1 site(s), V = 100, c = 1: L must reach 104 steps; block response at that point (2,)
+   cell cost of R: 1.800 (alone R costs 2.800, far above the pass)
+   lowest escaping pass: height 0.9981, saddle (L, block, R) = (103, 2, 1), ends at (103, 2, 2)
+   just below that height the state is at rest: min energy on the basin = 0.0000 over 107 configurations; max energy 0.2000
+   with block site 1 frozen: lowest escaping pass = 2.800
+   with R frozen: None
+   with L frozen: 2.800
+   cell costs of L (elastic terms removed), first and last five: ['-1.00', '-3.00', '-5.00', '-7.00', '-9.00'] ... ['-199.00', '-201.00', '-202.00', '-204.00', '-205.00']
+block of 1 site(s), V = 1000, c = 1: L must reach 1004 steps; block response at that point (2,)
+   cell cost of R: 1.800 (alone R costs 2.800, far above the pass)
+   lowest escaping pass: height 0.9998, saddle (L, block, R) = (1003, 2, 1), ends at (1003, 2, 2)
+   just below that height the state is at rest: min energy on the basin = 0.0000 over 1007 configurations; max energy 0.2000
+   with block site 1 frozen: lowest escaping pass = 2.800
+   with R frozen: None
+   with L frozen: 2.800
+   cell costs of L (elastic terms removed), first and last five: ['-1.00', '-3.00', '-5.00', '-7.00', '-9.00'] ... ['-1999.00', '-2001.00', '-2002.00', '-2004.00', '-2005.00']
+block of 2 site(s), V = 10, c = 1: L must reach 36 steps; block response at that point (14, 2)
+   cell cost of R: 1.800 (alone R costs 2.800, far above the pass)
+   lowest escaping pass: height 0.9889, saddle (L, block, R) = (34, 13, 2, 1), ends at (34, 13, 2, 2)
+   just below that height the state is at rest: min energy on the basin = 0.0000 over 55 configurations; max energy 0.2000
+   with block site 1 frozen: lowest escaping pass = 2.800
+   with block site 2 frozen: lowest escaping pass = 2.800
+   with R frozen: None
+   with L frozen: 2.800
+   cell costs of L (elastic terms removed), first and last five: ['-0.99', '-2.99', '-4.99', '-6.99', '-8.99'] ... ['-51.99', '-52.99', '-54.99', '-55.99', '-56.99']
+block of 3 site(s), V = 5, c = 1: L must reach 38 steps; block response at that point (21, 9, 2)
+   cell cost of R: 1.800 (alone R costs 2.800, far above the pass)
+   lowest escaping pass: height 0.9842, saddle (L, block, R) = (35, 19, 8, 2, 1), ends at (35, 19, 8, 2, 2)
+   just below that height the state is at rest: min energy on the basin = 0.0000 over 86 configurations; max energy 0.2000
+   with block site 1 frozen: lowest escaping pass = 2.800
+   with block site 2 frozen: lowest escaping pass = 2.800
+   with block site 3 frozen: lowest escaping pass = 2.800
+   with R frozen: None
+   with L frozen: 2.800
+   cell costs of L (elastic terms removed), first and last five: ['-0.99', '-2.99', '-4.99', '-6.99', '-8.99'] ... ['-48.99', '-50.99', '-51.99', '-52.99', '-53.99']
